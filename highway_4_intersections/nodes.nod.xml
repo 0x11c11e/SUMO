@@ -1,0 +1,24 @@
+<nodes>
+    <!-- Highway Endpoints -->
+    <node id="W_End" x="-500" y="0" />
+    <node id="E_End" x="1100" y="0" />
+
+    <!-- Intersections (Traffic Lights) -->
+    <node id="J1" x="0" y="0" type="traffic_light" />
+    <node id="J2" x="200" y="0" type="traffic_light" />
+    <node id="J3" x="400" y="0" type="traffic_light" />
+    <node id="J4" x="600" y="0" type="traffic_light" />
+
+    <!-- Cross Street Endpoints -->
+    <node id="N1" x="0" y="200" />
+    <node id="S1" x="0" y="-200" />
+    
+    <node id="N2" x="200" y="200" />
+    <node id="S2" x="200" y="-200" />
+
+    <node id="N3" x="400" y="200" />
+    <node id="S3" x="400" y="-200" />
+
+    <node id="N4" x="600" y="200" />
+    <node id="S4" x="600" y="-200" />
+</nodes>

@@ -1,0 +1,203 @@
+[
+  {
+    "step": 124,
+    "sim_time": 125.0,
+    "ground_truth_events": [
+      {
+        "type": "speeding_proxy",
+        "vehicle": "flow_WE.14",
+        "step": 124,
+        "sim_time": 125.0,
+        "speed_mps": 40,
+        "note": "speed forced above typical limits (proxy for unlawful speeding)",
+        "lane_id": "J3_J4_1",
+        "road_id": "J3_J4"
+      }
+    ],
+    "telemetry": {
+      "J1": {
+        "current_phase": "HIGHWAY (Green)",
+        "W": {
+          "queue_length": 0,
+          "avg_speed": 12.407556609556089,
+          "vehicle_count": 4,
+          "lanes": [
+            "W_J1_0",
+            "W_J1_1",
+            "W_J1_2"
+          ]
+        },
+        "E": {
+          "queue_length": 0,
+          "avg_speed": 9.098969349212782,
+          "vehicle_count": 3,
+          "lanes": [
+            "J2_J1_0",
+            "J2_J1_1",
+            "J2_J1_2"
+          ]
+        },
+        "N": {
+          "queue_length": 0,
+          "avg_speed": 14.270747367131989,
+          "vehicle_count": 1,
+          "lanes": [
+            "N1_J1_0",
+            "N1_J1_1"
+          ]
+        },
+        "S": {
+          "queue_length": 0,
+          "avg_speed": 13.914998773985076,
+          "vehicle_count": 1,
+          "lanes": [
+            "S1_J1_0",
+            "S1_J1_1"
+          ]
+        }
+      },
+      "J2": {
+        "current_phase": "HIGHWAY (Green)",
+        "W": {
+          "queue_length": 0,
+          "avg_speed": 25.0,
+          "vehicle_count": 0,
+          "lanes": [
+            "J1_J2_0",
+            "J1_J2_1",
+            "J1_J2_2"
+          ]
+        },
+        "E": {
+          "queue_length": 0,
+          "avg_speed": 17.450653712738,
+          "vehicle_count": 1,
+          "lanes": [
+            "J3_J2_0",
+            "J3_J2_1",
+            "J3_J2_2"
+          ]
+        },
+        "N": {
+          "queue_length": 0,
+          "avg_speed": 12.323012433365106,
+          "vehicle_count": 1,
+          "lanes": [
+            "N2_J2_0",
+            "N2_J2_1"
+          ]
+        },
+        "S": {
+          "queue_length": 0,
+          "avg_speed": 14.030045983318704,
+          "vehicle_count": 1,
+          "lanes": [
+            "S2_J2_0",
+            "S2_J2_1"
+          ]
+        }
+      },
+      "J3": {
+        "current_phase": "HIGHWAY (Green)",
+        "W": {
+          "queue_length": 0,
+          "avg_speed": 25.0,
+          "vehicle_count": 0,
+          "lanes": [
+            "J2_J3_0",
+            "J2_J3_1",
+            "J2_J3_2"
+          ]
+        },
+        "E": {
+          "queue_length": 0,
+          "avg_speed": 25.0,
+          "vehicle_count": 0,
+          "lanes": [
+            "J4_J3_0",
+            "J4_J3_1",
+            "J4_J3_2"
+          ]
+        },
+        "N": {
+          "queue_length": 0,
+          "avg_speed": 14.979181528330084,
+          "vehicle_count": 1,
+          "lanes": [
+            "N3_J3_0",
+            "N3_J3_1"
+          ]
+        },
+        "S": {
+          "queue_length": 0,
+          "avg_speed": 11.913444010116045,
+          "vehicle_count": 1,
+          "lanes": [
+            "S3_J3_0",
+            "S3_J3_1"
+          ]
+        }
+      },
+      "J4": {
+        "current_phase": "HIGHWAY (Green)",
+        "W": {
+          "queue_length": 0,
+          "avg_speed": 9.102637339978438,
+          "vehicle_count": 2,
+          "lanes": [
+            "J3_J4_0",
+            "J3_J4_1",
+            "J3_J4_2"
+          ]
+        },
+        "E": {
+          "queue_length": 0,
+          "avg_speed": 12.268459938795507,
+          "vehicle_count": 4,
+          "lanes": [
+            "E_J4_0",
+            "E_J4_1",
+            "E_J4_2"
+          ]
+        },
+        "N": {
+          "queue_length": 0,
+          "avg_speed": 14.079989184988662,
+          "vehicle_count": 1,
+          "lanes": [
+            "N4_J4_0",
+            "N4_J4_1"
+          ]
+        },
+        "S": {
+          "queue_length": 0,
+          "avg_speed": 9.746258132324794,
+          "vehicle_count": 1,
+          "lanes": [
+            "S4_J4_0",
+            "S4_J4_1"
+          ]
+        }
+      }
+    },
+    "ticket": {
+      "incident_type": "speeding_proxy",
+      "location": "J3_J4_1",
+      "severity": 2,
+      "confidence": 0.9,
+      "evidence": [
+        "Vehicle: flow_WE.14",
+        "Speed: 40 mps",
+        "Note: speed forced above typical limits (proxy for unlawful speeding)"
+      ],
+      "recommended_actions": [
+        "Monitor area for increased speeding",
+        "Issue warning to vehicle if possible"
+      ],
+      "summary": "A vehicle was detected speeding on lane J3_J4_1, exceeding the typical speed limits. No immediate obstruction or danger reported.",
+      "_raw": "{\n  \"incident_type\": \"speeding_proxy\",\n  \"location\": \"J3_J4_1\",\n  \"severity\": 2,\n  \"confidence\": 0.9,\n  \"evidence\": [\n    \"Vehicle: flow_WE.14\",\n    \"Speed: 40 mps\",\n    \"Note: speed forced above typical limits (proxy for unlawful speeding)\"\n  ],\n  \"recommended_actions\": [\n    \"Monitor area for increased speeding\",\n    \"Issue warning to vehicle if possible\"\n  ],\n  \"summary\": \"A vehicle was detected speeding on lane J3_J4_1, exceeding the typical speed limits. No immediate obstruction or danger reported.\"\n}",
+      "_schema_mode": "fallback_parse",
+      "_schema_error": "Error code: 400 - {'error': {'message': \"Invalid schema for response_format 'incident_ticket': In context=(), 'additionalProperties' is required to be supplied and to be false.\", 'type': 'invalid_request_error', 'param': 'response_format', 'code': None}}"
+    }
+  }
+]

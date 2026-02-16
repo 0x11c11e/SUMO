@@ -1,0 +1,13 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="55.55"/>
+
+    <route id="NS" edges="N2C C2S"/>
+    <route id="SN" edges="S2C C2N"/>
+    <route id="EW" edges="E2C C2W"/>
+    <route id="WE" edges="W2C C2E"/>
+
+    <flow id="flow_NS" type="car" route="NS" begin="0" end="3600" probability="0.1"/>
+    <flow id="flow_SN" type="car" route="SN" begin="0" end="3600" probability="0.1"/>
+    <flow id="flow_EW" type="car" route="EW" begin="0" end="3600" probability="0.1"/>
+    <flow id="flow_WE" type="car" route="WE" begin="0" end="3600" probability="0.1"/>
+</routes>

@@ -1,0 +1,40 @@
+<edges>
+    <!-- Highway Edges (West-East) -->
+    <edge id="W_J1" from="W_End" to="J1" priority="3" numLanes="3" speed="25.0" name="Highway 101 EB" />
+    <edge id="J1_J2" from="J1" to="J2" priority="3" numLanes="3" speed="25.0" name="Highway 101 EB" />
+    <edge id="J2_J3" from="J2" to="J3" priority="3" numLanes="3" speed="25.0" name="Highway 101 EB" />
+    <edge id="J3_J4" from="J3" to="J4" priority="3" numLanes="3" speed="25.0" name="Highway 101 EB" />
+    <edge id="J4_E" from="J4" to="E_End" priority="3" numLanes="3" speed="25.0" name="Highway 101 EB" />
+
+    <!-- Highway Edges (East-West) -->
+    <edge id="E_J4" from="E_End" to="J4" priority="3" numLanes="3" speed="25.0" name="Highway 101 WB" />
+    <edge id="J4_J3" from="J4" to="J3" priority="3" numLanes="3" speed="25.0" name="Highway 101 WB" />
+    <edge id="J3_J2" from="J3" to="J2" priority="3" numLanes="3" speed="25.0" name="Highway 101 WB" />
+    <edge id="J2_J1" from="J2" to="J1" priority="3" numLanes="3" speed="25.0" name="Highway 101 WB" />
+    <edge id="J1_W" from="J1" to="W_End" priority="3" numLanes="3" speed="25.0" name="Highway 101 WB" />
+
+    <!-- Cross Streets (North-South) -->
+    <!-- Intersection 1 -->
+    <edge id="N1_J1" from="N1" to="J1" priority="2" numLanes="2" speed="15.0" name="1st Avenue" />
+    <edge id="J1_S1" from="J1" to="S1" priority="2" numLanes="2" speed="15.0" name="1st Avenue" />
+    <edge id="S1_J1" from="S1" to="J1" priority="2" numLanes="2" speed="15.0" name="1st Avenue" />
+    <edge id="J1_N1" from="J1" to="N1" priority="2" numLanes="2" speed="15.0" name="1st Avenue" />
+
+    <!-- Intersection 2 -->
+    <edge id="N2_J2" from="N2" to="J2" priority="2" numLanes="2" speed="15.0" name="2nd Avenue" />
+    <edge id="J2_S2" from="J2" to="S2" priority="2" numLanes="2" speed="15.0" name="2nd Avenue" />
+    <edge id="S2_J2" from="S2" to="J2" priority="2" numLanes="2" speed="15.0" name="2nd Avenue" />
+    <edge id="J2_N2" from="J2" to="N2" priority="2" numLanes="2" speed="15.0" name="2nd Avenue" />
+
+    <!-- Intersection 3 -->
+    <edge id="N3_J3" from="N3" to="J3" priority="2" numLanes="2" speed="15.0" name="3rd Avenue" />
+    <edge id="J3_S3" from="J3" to="S3" priority="2" numLanes="2" speed="15.0" name="3rd Avenue" />
+    <edge id="S3_J3" from="S3" to="J3" priority="2" numLanes="2" speed="15.0" name="3rd Avenue" />
+    <edge id="J3_N3" from="J3" to="N3" priority="2" numLanes="2" speed="15.0" name="3rd Avenue" />
+
+    <!-- Intersection 4 -->
+    <edge id="N4_J4" from="N4" to="J4" priority="2" numLanes="2" speed="15.0" name="4th Avenue" />
+    <edge id="J4_S4" from="J4" to="S4" priority="2" numLanes="2" speed="15.0" name="4th Avenue" />
+    <edge id="S4_J4" from="S4" to="J4" priority="2" numLanes="2" speed="15.0" name="4th Avenue" />
+    <edge id="J4_N4" from="J4" to="N4" priority="2" numLanes="2" speed="15.0" name="4th Avenue" />
+</edges>

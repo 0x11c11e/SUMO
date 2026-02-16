@@ -1,0 +1,50 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.9" tau="1.5" actionStepLength="1.0" length="5" minGap="0.1" maxSpeed="55.56" color="1,1,0"/>
+    <vType id="truck" accel="0.8" decel="3.5" sigma="0.9" tau="1.5" actionStepLength="1.0" length="7" minGap="0.1" maxSpeed="36.11" color="1,0,0"/>
+    <vType id="fast_car" accel="3.0" decel="5.0" sigma="0.9" tau="1.5" actionStepLength="1.0" length="5" minGap="0.1" maxSpeed="70.0" color="0,0,1"/>
+
+    <vType id="bicycle" vClass="bicycle" accel="1.2" decel="3.0" sigma="0.5" length="1.6" minGap="0.5" maxSpeed="5.5" color="0,1,0"/>
+    <vType id="pedestrian" vClass="pedestrian" length="0.21" width="0.48" maxSpeed="1.4" color="1,0,1"/>
+
+    <!-- Highway Flows -->
+    <!-- West to East -->
+    <flow id="flow_WE" begin="0" end="3600" number="1000" from="W_J1" to="J4_E" type="car" departPos="last" departSpeed="max" />
+    <flow id="flow_WE_truck" begin="0" end="3600" number="200" from="W_J1" to="J4_E" type="truck" departPos="last" departSpeed="max" />
+    
+    <!-- East to West -->
+    <flow id="flow_EW" begin="0" end="3600" number="1000" from="E_J4" to="J1_W" type="car" departPos="last" departSpeed="max" />
+    <flow id="flow_EW_truck" begin="0" end="3600" number="200" from="E_J4" to="J1_W" type="truck" departPos="last" departSpeed="max" />
+
+    <!-- Cross Street Flows -->
+    <!-- Intersection 1 -->
+    <flow id="flow_N1S1" begin="0" end="3600" number="200" from="N1_J1" to="J1_S1" type="car" />
+    <flow id="flow_S1N1" begin="0" end="3600" number="200" from="S1_J1" to="J1_N1" type="car" />
+    <flow id="flow_N1S1_bike" begin="0" end="3600" number="50" from="N1_J1" to="J1_S1" type="bicycle" />
+    <personFlow id="person_N1S1" begin="0" end="3600" number="50">
+        <walk from="N1_J1" to="J1_S1"/>
+    </personFlow>
+    
+    <!-- Intersection 2 -->
+    <flow id="flow_N2S2" begin="0" end="3600" number="200" from="N2_J2" to="J2_S2" type="car" />
+    <flow id="flow_S2N2" begin="0" end="3600" number="200" from="S2_J2" to="J2_N2" type="car" />
+    <flow id="flow_N2S2_bike" begin="0" end="3600" number="50" from="N2_J2" to="J2_S2" type="bicycle" />
+    <personFlow id="person_N2S2" begin="0" end="3600" number="50">
+        <walk from="N2_J2" to="J2_S2"/>
+    </personFlow>
+
+    <!-- Intersection 3 -->
+    <flow id="flow_N3S3" begin="0" end="3600" number="200" from="N3_J3" to="J3_S3" type="car" />
+    <flow id="flow_S3N3" begin="0" end="3600" number="200" from="S3_J3" to="J3_N3" type="car" />
+    <flow id="flow_S3N3_bike" begin="0" end="3600" number="50" from="S3_J3" to="J3_N3" type="bicycle" />
+    <personFlow id="person_S3N3" begin="0" end="3600" number="50">
+        <walk from="S3_J3" to="J3_N3"/>
+    </personFlow>
+
+    <!-- Intersection 4 -->
+    <flow id="flow_N4S4" begin="0" end="3600" number="200" from="N4_J4" to="J4_S4" type="car" />
+    <flow id="flow_S4N4" begin="0" end="3600" number="200" from="S4_J4" to="J4_N4" type="car" />
+    <flow id="flow_S4N4_bike" begin="0" end="3600" number="50" from="S4_J4" to="J4_N4" type="bicycle" />
+    <personFlow id="person_S4N4" begin="0" end="3600" number="50">
+        <walk from="S4_J4" to="J4_N4"/>
+    </personFlow>
+</routes>

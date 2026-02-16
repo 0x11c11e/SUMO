@@ -1,0 +1,13 @@
+<edges>
+    <edge id="N2C" from="N" to="center" priority="78" numLanes="2" speed="13.89"/>
+    <edge id="C2N" from="center" to="N" priority="78" numLanes="2" speed="13.89"/>
+    
+    <edge id="S2C" from="S" to="center" priority="78" numLanes="2" speed="13.89"/>
+    <edge id="C2S" from="center" to="S" priority="78" numLanes="2" speed="13.89"/>
+    
+    <edge id="E2C" from="E" to="center" priority="78" numLanes="2" speed="13.89"/>
+    <edge id="C2E" from="center" to="E" priority="78" numLanes="2" speed="13.89"/>
+    
+    <edge id="W2C" from="W" to="center" priority="78" numLanes="2" speed="13.89"/>
+    <edge id="C2W" from="center" to="W" priority="78" numLanes="2" speed="13.89"/>
+</edges>
